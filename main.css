@@ -1,0 +1,56 @@
+body {
+    font-family: Roboto, sans-serif;
+}
+
+#cabecalho .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-cardapio .nav-link.active:hover{
+    color: antiquewhite;
+}
+
+.navbar,
+#fale-conosco button {
+    background-color: rgb(27, 14, 39);
+}
+
+.section-title,
+.nav-link,
+#fale-conosco button  {
+    font-family: Pacifico, cursive;
+    color: antiquewhite;
+}
+
+.nav-link {
+    background-color: rgb(94, 94, 223);
+}
+
+#eventos,
+#fale-conosco{
+    background-color: #ffeae6;
+}
+
+.carousel-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+.text-colored{
+    color: rgb(122, 96, 62);
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+
+@media (max-width: 767px){ 
+    .carousel-item img{
+        height: 280px;
+    } 
+}
